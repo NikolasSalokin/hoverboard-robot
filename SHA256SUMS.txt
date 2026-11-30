@@ -1,0 +1,8 @@
+f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0  ./esp32/boot_app0.bin
+f7ec7b7d9026e12dd3616bf79cee0e78974a2605afbc2863fcfb0ac9aeb159d4  ./esp32/bootloader.bin
+9dd4f7c0a2d65c10cec905090892813e11bd0f830d206793b8c3c373e8c5b692  ./esp32/firmware.bin
+8a619efa1dfee1eb620d0b52cf0de25ecf9c80068c44f2f34ba5a3189eec63b5  ./esp32/firmware_merged.bin
+148b959cbff1c38aa8e1d5c0ba9d612c54997b945e56a63f41223eef650653a1  ./esp32/partitions.bin
+44e21a4b4002a4134c269b81db0f9b440eabbf6ee73b15f95832a6f4c80f9916  ./stm32/firmware.bin
+45400d456ac5f79b8438febb06a1952e07c16f2370fb0f27dcfbda6d11ae0b12  ./stm32/firmware.elf
+ba8a38907c5f46d0edb403be7be8e376d06ae51bcd7c9e83feeb6e5c4fc384fb  ./stm32/firmware.hex

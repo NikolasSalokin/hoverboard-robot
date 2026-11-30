@@ -1,0 +1,13 @@
+# PlatformIO / Arduino build
+.pio/
+.pioenvs/
+build/
+*.sconsign.dblite
+
+# Python
+__pycache__/
+*.pyc
+
+# Logs (временные)
+*.log
+.pioenvs/

@@ -1,0 +1,1717 @@
+==================================================================
+ ТЕСТ 1: режим 'только связь' (--mode 1), 4 секунды, лимит 150
+==================================================================
+Подключено к 127.0.0.1:8881 (лимит команд = 150)
+=== Режим 1: только связь (нулевые команды), Ctrl+C для выхода ===
+Критерий успеха: приходят feedback, bat совпадает с мультиметром.
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+cmd1=    0 cmd2=    0 speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C | led=0x0000
+==================================================================
+ ТЕСТ 2: тест колёс (--mode 2), скорость 60, лимит 150
+==================================================================
+Подключено к 127.0.0.1:8881 (лимит команд = 150)
+=== Режим 2: тест колёс (поднимите колёса в воздух!) ===
+Скорость теста: 60
+
+>> ЛЕВОЕ вперёд [left=60, right=0]
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     1 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     2 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     3 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     4 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     5 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     6 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     7 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     8 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     9 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    10 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    11 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    12 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    13 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    14 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    15 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    16 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    17 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    18 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    19 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    20 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    21 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    22 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    23 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    24 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    25 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    26 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    27 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    28 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    29 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    30 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    31 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    32 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    33 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    34 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    35 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    36 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    37 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    38 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    39 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    41 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    42 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    43 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    44 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    45 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    46 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    47 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    48 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    49 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    50 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    51 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    52 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    53 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    54 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    55 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    56 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    57 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    58 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    59 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+
+>> ПРАВОЕ вперёд [left=0, right=60]
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=     1 speedL=    59 | bat=39.00 В | temp=33.5 °C
+  speedR=     2 speedL=    58 | bat=39.00 В | temp=33.5 °C
+  speedR=     3 speedL=    57 | bat=39.00 В | temp=33.5 °C
+  speedR=     4 speedL=    56 | bat=39.00 В | temp=33.5 °C
+  speedR=     5 speedL=    55 | bat=39.00 В | temp=33.5 °C
+  speedR=     6 speedL=    54 | bat=39.00 В | temp=33.5 °C
+  speedR=     7 speedL=    53 | bat=39.00 В | temp=33.5 °C
+  speedR=     8 speedL=    52 | bat=39.00 В | temp=33.5 °C
+  speedR=     9 speedL=    51 | bat=39.00 В | temp=33.5 °C
+  speedR=    10 speedL=    50 | bat=39.00 В | temp=33.5 °C
+  speedR=    11 speedL=    49 | bat=39.00 В | temp=33.5 °C
+  speedR=    12 speedL=    48 | bat=39.00 В | temp=33.5 °C
+  speedR=    13 speedL=    47 | bat=39.00 В | temp=33.5 °C
+  speedR=    14 speedL=    46 | bat=39.00 В | temp=33.5 °C
+  speedR=    15 speedL=    45 | bat=39.00 В | temp=33.5 °C
+  speedR=    16 speedL=    44 | bat=39.00 В | temp=33.5 °C
+  speedR=    17 speedL=    43 | bat=39.00 В | temp=33.5 °C
+  speedR=    18 speedL=    42 | bat=39.00 В | temp=33.5 °C
+  speedR=    19 speedL=    41 | bat=39.00 В | temp=33.5 °C
+  speedR=    20 speedL=    40 | bat=39.00 В | temp=33.5 °C
+  speedR=    21 speedL=    39 | bat=39.00 В | temp=33.5 °C
+  speedR=    22 speedL=    38 | bat=39.00 В | temp=33.5 °C
+  speedR=    23 speedL=    37 | bat=39.00 В | temp=33.5 °C
+  speedR=    24 speedL=    36 | bat=39.00 В | temp=33.5 °C
+  speedR=    25 speedL=    35 | bat=39.00 В | temp=33.5 °C
+  speedR=    26 speedL=    34 | bat=39.00 В | temp=33.5 °C
+  speedR=    27 speedL=    33 | bat=39.00 В | temp=33.5 °C
+  speedR=    28 speedL=    32 | bat=39.00 В | temp=33.5 °C
+  speedR=    29 speedL=    31 | bat=39.00 В | temp=33.5 °C
+  speedR=    30 speedL=    30 | bat=39.00 В | temp=33.5 °C
+  speedR=    31 speedL=    29 | bat=39.00 В | temp=33.5 °C
+  speedR=    32 speedL=    28 | bat=39.00 В | temp=33.5 °C
+  speedR=    33 speedL=    27 | bat=39.00 В | temp=33.5 °C
+  speedR=    34 speedL=    26 | bat=39.00 В | temp=33.5 °C
+  speedR=    35 speedL=    25 | bat=39.00 В | temp=33.5 °C
+  speedR=    36 speedL=    24 | bat=39.00 В | temp=33.5 °C
+  speedR=    37 speedL=    23 | bat=39.00 В | temp=33.5 °C
+  speedR=    38 speedL=    22 | bat=39.00 В | temp=33.5 °C
+  speedR=    39 speedL=    21 | bat=39.00 В | temp=33.5 °C
+  speedR=    40 speedL=    20 | bat=39.00 В | temp=33.5 °C
+  speedR=    41 speedL=    19 | bat=39.00 В | temp=33.5 °C
+  speedR=    42 speedL=    18 | bat=39.00 В | temp=33.5 °C
+  speedR=    43 speedL=    17 | bat=39.00 В | temp=33.5 °C
+  speedR=    44 speedL=    16 | bat=39.00 В | temp=33.5 °C
+  speedR=    45 speedL=    15 | bat=39.00 В | temp=33.5 °C
+  speedR=    46 speedL=    14 | bat=39.00 В | temp=33.5 °C
+  speedR=    47 speedL=    13 | bat=39.00 В | temp=33.5 °C
+  speedR=    48 speedL=    12 | bat=39.00 В | temp=33.5 °C
+  speedR=    49 speedL=    11 | bat=39.00 В | temp=33.5 °C
+  speedR=    50 speedL=    10 | bat=39.00 В | temp=33.5 °C
+  speedR=    51 speedL=     9 | bat=39.00 В | temp=33.5 °C
+  speedR=    52 speedL=     8 | bat=39.00 В | temp=33.5 °C
+  speedR=    53 speedL=     7 | bat=39.00 В | temp=33.5 °C
+  speedR=    54 speedL=     6 | bat=39.00 В | temp=33.5 °C
+  speedR=    55 speedL=     5 | bat=39.00 В | temp=33.5 °C
+  speedR=    56 speedL=     4 | bat=39.00 В | temp=33.5 °C
+  speedR=    57 speedL=     3 | bat=39.00 В | temp=33.5 °C
+  speedR=    58 speedL=     2 | bat=39.00 В | temp=33.5 °C
+  speedR=    59 speedL=     1 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+
+>> ОБА вперёд [left=60, right=60]
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     1 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     2 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     3 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     4 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     5 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     6 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     7 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     8 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=     9 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    10 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    11 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    12 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    13 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    14 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    15 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    16 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    17 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    18 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    19 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    20 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    21 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    22 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    23 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    24 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    25 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    26 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    27 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    28 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    29 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    30 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    31 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    32 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    33 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    34 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    35 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    36 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    37 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    38 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    39 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    40 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    41 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    42 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    43 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    44 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    45 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    46 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    47 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    48 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    49 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    50 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    51 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    52 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    53 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    54 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    55 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    56 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    57 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    58 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    59 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+
+>> СТОП [left=0, right=0]
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    60 speedL=    60 | bat=39.00 В | temp=33.5 °C
+  speedR=    59 speedL=    59 | bat=39.00 В | temp=33.5 °C
+  speedR=    58 speedL=    58 | bat=39.00 В | temp=33.5 °C
+  speedR=    57 speedL=    57 | bat=39.00 В | temp=33.5 °C
+  speedR=    56 speedL=    56 | bat=39.00 В | temp=33.5 °C
+  speedR=    55 speedL=    55 | bat=39.00 В | temp=33.5 °C
+  speedR=    54 speedL=    54 | bat=39.00 В | temp=33.5 °C
+  speedR=    53 speedL=    53 | bat=39.00 В | temp=33.5 °C
+  speedR=    52 speedL=    52 | bat=39.00 В | temp=33.5 °C
+  speedR=    51 speedL=    51 | bat=39.00 В | temp=33.5 °C
+  speedR=    50 speedL=    50 | bat=39.00 В | temp=33.5 °C
+  speedR=    49 speedL=    49 | bat=39.00 В | temp=33.5 °C
+  speedR=    48 speedL=    48 | bat=39.00 В | temp=33.5 °C
+  speedR=    47 speedL=    47 | bat=39.00 В | temp=33.5 °C
+  speedR=    46 speedL=    46 | bat=39.00 В | temp=33.5 °C
+  speedR=    45 speedL=    45 | bat=39.00 В | temp=33.5 °C
+  speedR=    44 speedL=    44 | bat=39.00 В | temp=33.5 °C
+  speedR=    43 speedL=    43 | bat=39.00 В | temp=33.5 °C
+  speedR=    42 speedL=    42 | bat=39.00 В | temp=33.5 °C
+  speedR=    41 speedL=    41 | bat=39.00 В | temp=33.5 °C
+  speedR=    40 speedL=    40 | bat=39.00 В | temp=33.5 °C
+  speedR=    39 speedL=    39 | bat=39.00 В | temp=33.5 °C
+  speedR=    38 speedL=    38 | bat=39.00 В | temp=33.5 °C
+  speedR=    37 speedL=    37 | bat=39.00 В | temp=33.5 °C
+  speedR=    36 speedL=    36 | bat=39.00 В | temp=33.5 °C
+  speedR=    35 speedL=    35 | bat=39.00 В | temp=33.5 °C
+  speedR=    34 speedL=    34 | bat=39.00 В | temp=33.5 °C
+  speedR=    33 speedL=    33 | bat=39.00 В | temp=33.5 °C
+  speedR=    32 speedL=    32 | bat=39.00 В | temp=33.5 °C
+  speedR=    31 speedL=    31 | bat=39.00 В | temp=33.5 °C
+  speedR=    30 speedL=    30 | bat=39.00 В | temp=33.5 °C
+  speedR=    29 speedL=    29 | bat=39.00 В | temp=33.5 °C
+  speedR=    28 speedL=    28 | bat=39.00 В | temp=33.5 °C
+  speedR=    27 speedL=    27 | bat=39.00 В | temp=33.5 °C
+  speedR=    26 speedL=    26 | bat=39.00 В | temp=33.5 °C
+  speedR=    25 speedL=    25 | bat=39.00 В | temp=33.5 °C
+  speedR=    24 speedL=    24 | bat=39.00 В | temp=33.5 °C
+  speedR=    23 speedL=    23 | bat=39.00 В | temp=33.5 °C
+  speedR=    22 speedL=    22 | bat=39.00 В | temp=33.5 °C
+  speedR=    21 speedL=    21 | bat=39.00 В | temp=33.5 °C
+  speedR=    20 speedL=    20 | bat=39.00 В | temp=33.5 °C
+  speedR=    19 speedL=    19 | bat=39.00 В | temp=33.5 °C
+  speedR=    18 speedL=    18 | bat=39.00 В | temp=33.5 °C
+  speedR=    17 speedL=    17 | bat=39.00 В | temp=33.5 °C
+  speedR=    16 speedL=    16 | bat=39.00 В | temp=33.5 °C
+  speedR=    15 speedL=    15 | bat=39.00 В | temp=33.5 °C
+  speedR=    14 speedL=    14 | bat=39.00 В | temp=33.5 °C
+  speedR=    13 speedL=    13 | bat=39.00 В | temp=33.5 °C
+  speedR=    12 speedL=    12 | bat=39.00 В | temp=33.5 °C
+  speedR=    11 speedL=    11 | bat=39.00 В | temp=33.5 °C
+  speedR=    10 speedL=    10 | bat=39.00 В | temp=33.5 °C
+  speedR=     9 speedL=     9 | bat=39.00 В | temp=33.5 °C
+  speedR=     8 speedL=     8 | bat=39.00 В | temp=33.5 °C
+  speedR=     7 speedL=     7 | bat=39.00 В | temp=33.5 °C
+  speedR=     6 speedL=     6 | bat=39.00 В | temp=33.5 °C
+  speedR=     5 speedL=     5 | bat=39.00 В | temp=33.5 °C
+  speedR=     4 speedL=     4 | bat=39.00 В | temp=33.5 °C
+  speedR=     3 speedL=     3 | bat=39.00 В | temp=33.5 °C
+  speedR=     2 speedL=     2 | bat=39.00 В | temp=33.5 °C
+  speedR=     1 speedL=     1 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+
+Тест колёс завершён.
+Failsafe: отправляю нулевую команду и закрываю соединение...
+==================================================================
+ ТЕСТ 3: тест колёс с инверсиями (--inv-l --inv-r), скорость 40, лимит 100
+==================================================================
+Подключено к 127.0.0.1:8881 (лимит команд = 100)
+=== Режим 2: тест колёс (поднимите колёса в воздух!) ===
+Скорость теста: 40
+
+>> ЛЕВОЕ вперёд [left=40, right=0]
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    -1 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    -2 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    -3 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    -4 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    -5 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    -6 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    -7 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    -8 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=    -9 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -10 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -11 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -12 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -13 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -14 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -15 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -16 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -17 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -18 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -19 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -20 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -21 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -22 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -23 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -24 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -25 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -26 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -27 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -28 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -29 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -30 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -31 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -32 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -33 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -34 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -35 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -36 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -37 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -38 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -39 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+
+>> ПРАВОЕ вперёд [left=0, right=40]
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=    -1 speedL=   -39 | bat=39.00 В | temp=33.5 °C
+  speedR=    -2 speedL=   -38 | bat=39.00 В | temp=33.5 °C
+  speedR=    -3 speedL=   -37 | bat=39.00 В | temp=33.5 °C
+  speedR=    -4 speedL=   -36 | bat=39.00 В | temp=33.5 °C
+  speedR=    -5 speedL=   -35 | bat=39.00 В | temp=33.5 °C
+  speedR=    -6 speedL=   -34 | bat=39.00 В | temp=33.5 °C
+  speedR=    -7 speedL=   -33 | bat=39.00 В | temp=33.5 °C
+  speedR=    -8 speedL=   -32 | bat=39.00 В | temp=33.5 °C
+  speedR=    -9 speedL=   -31 | bat=39.00 В | temp=33.5 °C
+  speedR=   -10 speedL=   -30 | bat=39.00 В | temp=33.5 °C
+  speedR=   -11 speedL=   -29 | bat=39.00 В | temp=33.5 °C
+  speedR=   -12 speedL=   -28 | bat=39.00 В | temp=33.5 °C
+  speedR=   -13 speedL=   -27 | bat=39.00 В | temp=33.5 °C
+  speedR=   -14 speedL=   -26 | bat=39.00 В | temp=33.5 °C
+  speedR=   -15 speedL=   -25 | bat=39.00 В | temp=33.5 °C
+  speedR=   -16 speedL=   -24 | bat=39.00 В | temp=33.5 °C
+  speedR=   -17 speedL=   -23 | bat=39.00 В | temp=33.5 °C
+  speedR=   -18 speedL=   -22 | bat=39.00 В | temp=33.5 °C
+  speedR=   -19 speedL=   -21 | bat=39.00 В | temp=33.5 °C
+  speedR=   -20 speedL=   -20 | bat=39.00 В | temp=33.5 °C
+  speedR=   -21 speedL=   -19 | bat=39.00 В | temp=33.5 °C
+  speedR=   -22 speedL=   -18 | bat=39.00 В | temp=33.5 °C
+  speedR=   -23 speedL=   -17 | bat=39.00 В | temp=33.5 °C
+  speedR=   -24 speedL=   -16 | bat=39.00 В | temp=33.5 °C
+  speedR=   -25 speedL=   -15 | bat=39.00 В | temp=33.5 °C
+  speedR=   -26 speedL=   -14 | bat=39.00 В | temp=33.5 °C
+  speedR=   -27 speedL=   -13 | bat=39.00 В | temp=33.5 °C
+  speedR=   -28 speedL=   -12 | bat=39.00 В | temp=33.5 °C
+  speedR=   -29 speedL=   -11 | bat=39.00 В | temp=33.5 °C
+  speedR=   -30 speedL=   -10 | bat=39.00 В | temp=33.5 °C
+  speedR=   -31 speedL=    -9 | bat=39.00 В | temp=33.5 °C
+  speedR=   -32 speedL=    -8 | bat=39.00 В | temp=33.5 °C
+  speedR=   -33 speedL=    -7 | bat=39.00 В | temp=33.5 °C
+  speedR=   -34 speedL=    -6 | bat=39.00 В | temp=33.5 °C
+  speedR=   -35 speedL=    -5 | bat=39.00 В | temp=33.5 °C
+  speedR=   -36 speedL=    -4 | bat=39.00 В | temp=33.5 °C
+  speedR=   -37 speedL=    -3 | bat=39.00 В | temp=33.5 °C
+  speedR=   -38 speedL=    -2 | bat=39.00 В | temp=33.5 °C
+  speedR=   -39 speedL=    -1 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+
+>> ОБА вперёд [left=40, right=40]
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=    -1 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=    -2 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=    -3 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=    -4 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=    -5 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=    -6 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=    -7 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=    -8 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=    -9 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -10 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -11 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -12 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -13 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -14 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -15 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -16 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -17 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -18 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -19 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -20 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -21 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -22 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -23 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -24 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -25 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -26 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -27 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -28 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -29 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -30 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -31 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -32 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -33 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -34 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -35 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -36 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -37 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -38 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -39 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+
+>> СТОП [left=0, right=0]
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -40 speedL=   -40 | bat=39.00 В | temp=33.5 °C
+  speedR=   -39 speedL=   -39 | bat=39.00 В | temp=33.5 °C
+  speedR=   -38 speedL=   -38 | bat=39.00 В | temp=33.5 °C
+  speedR=   -37 speedL=   -37 | bat=39.00 В | temp=33.5 °C
+  speedR=   -36 speedL=   -36 | bat=39.00 В | temp=33.5 °C
+  speedR=   -35 speedL=   -35 | bat=39.00 В | temp=33.5 °C
+  speedR=   -34 speedL=   -34 | bat=39.00 В | temp=33.5 °C
+  speedR=   -33 speedL=   -33 | bat=39.00 В | temp=33.5 °C
+  speedR=   -32 speedL=   -32 | bat=39.00 В | temp=33.5 °C
+  speedR=   -31 speedL=   -31 | bat=39.00 В | temp=33.5 °C
+  speedR=   -30 speedL=   -30 | bat=39.00 В | temp=33.5 °C
+  speedR=   -29 speedL=   -29 | bat=39.00 В | temp=33.5 °C
+  speedR=   -28 speedL=   -28 | bat=39.00 В | temp=33.5 °C
+  speedR=   -27 speedL=   -27 | bat=39.00 В | temp=33.5 °C
+  speedR=   -26 speedL=   -26 | bat=39.00 В | temp=33.5 °C
+  speedR=   -25 speedL=   -25 | bat=39.00 В | temp=33.5 °C
+  speedR=   -24 speedL=   -24 | bat=39.00 В | temp=33.5 °C
+  speedR=   -23 speedL=   -23 | bat=39.00 В | temp=33.5 °C
+  speedR=   -22 speedL=   -22 | bat=39.00 В | temp=33.5 °C
+  speedR=   -21 speedL=   -21 | bat=39.00 В | temp=33.5 °C
+  speedR=   -20 speedL=   -20 | bat=39.00 В | temp=33.5 °C
+  speedR=   -19 speedL=   -19 | bat=39.00 В | temp=33.5 °C
+  speedR=   -18 speedL=   -18 | bat=39.00 В | temp=33.5 °C
+  speedR=   -17 speedL=   -17 | bat=39.00 В | temp=33.5 °C
+  speedR=   -16 speedL=   -16 | bat=39.00 В | temp=33.5 °C
+  speedR=   -15 speedL=   -15 | bat=39.00 В | temp=33.5 °C
+  speedR=   -14 speedL=   -14 | bat=39.00 В | temp=33.5 °C
+  speedR=   -13 speedL=   -13 | bat=39.00 В | temp=33.5 °C
+  speedR=   -12 speedL=   -12 | bat=39.00 В | temp=33.5 °C
+  speedR=   -11 speedL=   -11 | bat=39.00 В | temp=33.5 °C
+  speedR=   -10 speedL=   -10 | bat=39.00 В | temp=33.5 °C
+  speedR=    -9 speedL=    -9 | bat=39.00 В | temp=33.5 °C
+  speedR=    -8 speedL=    -8 | bat=39.00 В | temp=33.5 °C
+  speedR=    -7 speedL=    -7 | bat=39.00 В | temp=33.5 °C
+  speedR=    -6 speedL=    -6 | bat=39.00 В | temp=33.5 °C
+  speedR=    -5 speedL=    -5 | bat=39.00 В | temp=33.5 °C
+  speedR=    -4 speedL=    -4 | bat=39.00 В | temp=33.5 °C
+  speedR=    -3 speedL=    -3 | bat=39.00 В | temp=33.5 °C
+  speedR=    -2 speedL=    -2 | bat=39.00 В | temp=33.5 °C
+  speedR=    -1 speedL=    -1 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+  speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+
+Тест колёс завершён.
+Failsafe: отправляю нулевую команду и закрываю соединение...
+
+==================================================================
+
+==================================================================
+ТЕСТ 4: клавиатура tank (--mode 3 --drive tank): W, I, W, Q
+==================================================================
+--- старт (--drive tank) ---
+Подключено к 127.0.0.1:8881 (лимит команд = 150)
+=== Режим 3: клавиатура (tank), Q - выход ===
+  W/S - ЛЕВОЕ колесо, I/K - ПРАВОЕ, Q - выход
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+--- последние строки ---
+left=  80 right=  40 | speedR=    40 speedL=    58 | bat=39.00 В | temp=33.5 °C
+left=  80 right=  40 | speedR=    40 speedL=    59 | bat=39.00 В | temp=33.5 °C
+left=  80 right=  40 | speedR=    40 speedL=    60 | bat=39.00 В | temp=33.5 °C
+left=  80 right=  40 | speedR=    40 speedL=    61 | bat=39.00 В | temp=33.5 °C
+left=  80 right=  40 | speedR=    40 speedL=    62 | bat=39.00 В | temp=33.5 °C
+left=  80 right=  40 | speedR=    40 speedL=    63 | bat=39.00 В | temp=33.5 °C
+left=  80 right=  40 | speedR=    40 speedL=    64 | bat=39.00 В | temp=33.5 °C
+Failsafe: отправляю нулевую команду и закрываю соединение...
+--- конец вывода ---
+РЕЗУЛЬТАТ tank: выход по Q — OK
+
+==================================================================
+ТЕСТ 5: клавиатура car (--mode 3 --drive car): W, A, Q
+==================================================================
+--- старт (--drive car) ---
+Подключено к 127.0.0.1:8881 (лимит команд = 150)
+=== Режим 3: клавиатура (car), Q - выход ===
+  W/S - газ/тормоз, A/D - руль, Q - выход
+left=   0 right=   0 | speedR=    37 speedL=    62 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=    36 speedL=    61 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=    35 speedL=    60 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=    34 speedL=    59 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=    33 speedL=    58 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=    32 speedL=    57 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=    31 speedL=    56 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=    30 speedL=    55 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=    29 speedL=    54 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=    28 speedL=    53 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=    27 speedL=    52 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=    26 speedL=    51 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=    25 speedL=    50 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=    24 speedL=    49 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=    23 speedL=    48 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=    22 speedL=    47 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=    21 speedL=    46 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=    20 speedL=    45 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=    19 speedL=    44 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=    18 speedL=    43 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=    17 speedL=    42 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=    16 speedL=    41 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=    15 speedL=    40 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=    14 speedL=    39 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=    13 speedL=    38 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=    12 speedL=    37 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=    11 speedL=    36 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=    10 speedL=    35 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     9 speedL=    34 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     8 speedL=    33 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     7 speedL=    32 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     6 speedL=    31 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     5 speedL=    30 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     4 speedL=    29 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     3 speedL=    28 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     2 speedL=    27 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     1 speedL=    26 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=    25 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=    24 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=    23 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=    22 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=    21 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=    20 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=    19 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=    18 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=    17 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=    16 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=    15 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=    14 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=    13 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=    12 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=    11 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=    10 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     9 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     8 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     7 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     6 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     5 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     4 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     3 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     2 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     1 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=39.00 В | temp=33.5 °C
+--- последние строки ---
+left=  80 right=   0 | speedR=     6 speedL=    42 | bat=39.00 В | temp=33.5 °C
+left=  80 right=   0 | speedR=     5 speedL=    43 | bat=39.00 В | temp=33.5 °C
+left=  80 right=   0 | speedR=     4 speedL=    44 | bat=39.00 В | temp=33.5 °C
+left=  80 right=   0 | speedR=     3 speedL=    45 | bat=39.00 В | temp=33.5 °C
+left=  80 right=   0 | speedR=     2 speedL=    46 | bat=39.00 В | temp=33.5 °C
+left=  80 right=   0 | speedR=     1 speedL=    47 | bat=39.00 В | temp=33.5 °C
+left=  80 right=   0 | speedR=     0 speedL=    48 | bat=39.00 В | temp=33.5 °C
+Failsafe: отправляю нулевую команду и закрываю соединение...
+--- конец вывода ---
+РЕЗУЛЬТАТ car: выход по Q — OK

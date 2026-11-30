@@ -1,0 +1,24 @@
+АППАРАТНЫЙ ТЕСТ НА РЕАЛЬНОМ ЖЕЛЕЗЕ (коммит 4f141cb / bb42dc3):
+
+Режим 1 (только связь): поток feedback идёт стабильно,
+  bat=36.5-36.7 В (мультиметр 36.0 В), temp=38-49 °C, speedL/R=0.
+Режим 2 (тест колёс, скорость 60): колесо вращалось на ~8-9 об/мин
+  (ожидаемо для VOLTAGE-режима: 60/1000 * N_MOT_MAX(150));
+  левое/правое/оба — вперёд, направления корректны, инверсии не нужны.
+
+Режим 3 (клавиатура) — лог реального прогона:
+============================================================
+[клавиша w на 0.9 с]
+[клавиша i на 0.9 с]
+[клавиша s на 0.6 с]
+[клавиша k на 0.6 с]
+[клавиша q на 0.4 с]
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=36.64 В | temp=49.6 °C
+left=  40 right=   0 | speedR=     0 speedL=     0 | bat=36.64 В | temp=49.6 °C
+left=  40 right=  40 | speedR=     0 speedL=     0 | bat=36.64 В | temp=49.8 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=36.64 В | temp=49.6 °C
+left=  40 right=   0 | speedR=     0 speedL=     0 | bat=36.64 В | temp=49.6 °C
+left=  40 right=  40 | speedR=     0 speedL=     0 | bat=36.64 В | temp=49.8 °C
+left=  40 right=  40 | speedR=     0 speedL=     0 | bat=36.64 В | temp=49.8 °C
+left=   0 right=  40 | speedR=     0 speedL=     0 | bat=36.64 В | temp=49.8 °C
+left=   0 right=   0 | speedR=     0 speedL=     0 | bat=36.64 В | temp=49.8 °C
